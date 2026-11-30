@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-11-30
+
 ### Added
 
 - **Multi-outlet power strips (HS300, HS107, KP303, KP400).** A scan now lists
@@ -152,7 +154,8 @@ follows [Semantic Versioning](https://semver.org/) and the
 - **The refresh interval is now a fixed set of choices** (1, 2, 10, 15, 30 or
   60 seconds) instead of a free number field.
 
-[Unreleased]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.3...HEAD
+[Unreleased]: https://github.com/cicoub13/gladys-tp-link/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.3...v1.4.0
 [1.3.3]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.2...v1.3.3
 [1.3.2]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.0...v1.3.1
