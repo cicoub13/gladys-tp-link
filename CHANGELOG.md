@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+## [1.4.2] - 2027-01-01
+
 ### Security
 
 - The `ws` WebSocket library is updated to 8.23.4, which fixes two denial of
@@ -170,7 +172,8 @@ follows [Semantic Versioning](https://semver.org/) and the
 - **The refresh interval is now a fixed set of choices** (1, 2, 10, 15, 30 or
   60 seconds) instead of a free number field.
 
-[Unreleased]: https://github.com/cicoub13/gladys-tp-link/compare/v1.4.1...HEAD
+[Unreleased]: https://github.com/cicoub13/gladys-tp-link/compare/v1.4.2...HEAD
+[1.4.2]: https://github.com/cicoub13/gladys-tp-link/compare/v1.4.1...v1.4.2
 [1.4.1]: https://github.com/cicoub13/gladys-tp-link/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.3...v1.4.0
 [1.3.3]: https://github.com/cicoub13/gladys-tp-link/compare/v1.3.2...v1.3.3
